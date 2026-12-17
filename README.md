@@ -7,13 +7,11 @@ I am an aspiring Data Analyst passionate about transforming data into meaningful
 I have hands-on project experience in data analytics, dashboard development, data visualization, and database-driven applications. I am currently building my portfolio and seeking entry-level Data Analyst opportunities.
 
 ## 🛠️ Technical Skills
-
-- **Data Analysis:** Data Cleaning, Data Preprocessing, Exploratory Data Analysis (EDA)
-- **Programming:** Python, Pandas, NumPy, Matplotlib
-- **Database:** SQL, MySQL, Joins, Subqueries, Aggregations
-- **Business Intelligence:** Power BI, DAX, Power Query
-- **Spreadsheets:** Microsoft Excel
-- **Tools:** MySQL Workbench, VS Code, Jupyter Notebook
+SQL & Databases : SQL, MySQL, Joins, Subqueries, Aggregations, Group By, Filtering 
+BI & Visualization : Power BI, DAX, Power Query, Interactive Dashboards, Data Modeling 
+Programming & Analysis : Python, Pandas, NumPy, Exploratory Data Analysis (EDA) 
+Excel : Pivot Tables, VLOOKUP, XLOOKUP, Charts, Formulas, Data Analysis  
+Tools : MySQL Workbench, VS Code, Jupyter Notebook
 
 ## 📊 Featured Projects
 
@@ -39,7 +37,7 @@ A Power BI dashboard designed to analyze sales, profitability, product performan
 
 ## 💼 Professional Background
 
-Previously worked in CNC operations and mechanical maintenance. Now transitioning into Data Analytics, combining professional experience with technical skills in data analysis and visualization.
+Previously worked as a Mechanical Fitter and Mechanical Technician. Now transitioning into Data Analytics, combining professional experience with technical skills in data analysis and visualization.
 
 ## 🎯 Career Goal
 
