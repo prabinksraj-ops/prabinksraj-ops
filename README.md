@@ -38,7 +38,9 @@ A Power BI dashboard designed to analyze sales, profitability, product performan
 
 ## 💼 Professional Background
 
-Previously worked as a Mechanical Fitter and Mechanical Technician. Now transitioning into Data Analytics, combining professional experience with technical skills in data analysis and visualization.
+## 💼 Professional Background
+
+Previously worked as a Mechanical Fitter and Mechanical Technician with 4 years of professional experience. Now transitioning into Data Analytics, combining industry experience with technical skills in SQL, Python, Power BI, and Excel.
 
 ## 🎯 Career Goal
 
