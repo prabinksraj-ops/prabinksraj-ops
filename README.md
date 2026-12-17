@@ -7,12 +7,13 @@ I am an aspiring Data Analyst passionate about transforming data into meaningful
 I have hands-on project experience in data analytics, dashboard development, data visualization, and database-driven applications. I am currently building my portfolio and seeking entry-level Data Analyst opportunities.
 
 ## 🛠️ Technical Skills
-SQL & Databases : SQL, MySQL, Joins, Subqueries, Aggregations, Group By, Filtering 
-BI & Visualization : Power BI, DAX, Power Query, Interactive Dashboards, Data Modeling 
-Programming & Analysis : Python, Pandas, NumPy, Exploratory Data Analysis (EDA) 
-Excel : Pivot Tables, VLOOKUP, XLOOKUP, Charts, Formulas, Data Analysis  
-Tools : MySQL Workbench, VS Code, Jupyter Notebook
 
+- **SQL & Databases:** SQL, MySQL, Joins, Subqueries, Aggregations, GROUP BY, Filtering
+- **BI & Visualization:** Power BI, DAX, Power Query, Interactive Dashboards, Data Modeling
+- **Programming & Analysis:** Python, Pandas, NumPy, Exploratory Data Analysis (EDA)
+- **Excel:** Pivot Tables, VLOOKUP, XLOOKUP, Charts, Formulas, Data Analysis
+- **Tools:** MySQL Workbench, VS Code, Jupyter Notebook
+- 
 ## 📊 Featured Projects
 
 ### 1. Employee Management & HR Analytics System
