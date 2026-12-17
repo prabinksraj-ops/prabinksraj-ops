@@ -13,7 +13,7 @@ I have hands-on project experience in data analytics, dashboard development, dat
 - **Programming & Analysis:** Python, Pandas, NumPy, Exploratory Data Analysis (EDA)
 - **Excel:** Pivot Tables, VLOOKUP, XLOOKUP, Charts, Formulas, Data Analysis
 - **Tools:** MySQL Workbench, VS Code, Jupyter Notebook
-- 
+
 ## 📊 Featured Projects
 
 ### 1. Employee Management & HR Analytics System
